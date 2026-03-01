@@ -154,6 +154,8 @@ const corsOptions = {
     "http://localhost:5174",
     "http://localhost:5175",
     "https://utility-bil-management.vercel.app",
+    "https://smartbills-7b06f.web.app",
+    "https://smartbills-7b06f.firebaseapp.com",
   ],
   credentials: true,
   optionsSuccessStatus: 200,
